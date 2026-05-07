@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>用心學 認真做 | 學習心得分享</title>
+  <meta name="description" content="用心學，認真做。一個關於學習、成長與精進的心得分享平台，以日式職人精神，記錄每一步踏實的進步。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;700&family=Noto+Sans+JP:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-jp">用心學</span>
+        <span class="logo-dot">·</span>
+        <span class="logo-sub">認真做</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">關於我們</a></li>
+        <li><a href="#posts">學習分享</a></li>
+        <li><a href="#categories">主題分類</a></li>
+        <li><a href="#philosophy">學習哲學</a></li>
+        <li><a href="#community">社群迴響</a></li>
+        <li><a href="#contact" class="nav-cta">加入我們</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="選單">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=1600&q=80" alt="學習氛圍" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">— 職人學習精神 —</p>
+      <h1 class="hero-title">用心學<br /><span>認真做</span></h1>
+      <p class="hero-desc">每一次學習，都是對自己的承諾。<br />以匠人之心，記錄成長的每個足跡。</p>
+      <div class="hero-actions">
+        <a href="#posts" class="btn btn-primary">探索心得</a>
+        <a href="#about" class="btn btn-ghost">了解我們</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>向下探索</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>用心學習</span><span>·</span>
+      <span>認真實踐</span><span>·</span>
+      <span>持續成長</span><span>·</span>
+      <span>職人精神</span><span>·</span>
+      <span>日日精進</span><span>·</span>
+      <span>靜心思考</span><span>·</span>
+      <span>用心學習</span><span>·</span>
+      <span>認真實踐</span><span>·</span>
+      <span>持續成長</span><span>·</span>
+      <span>職人精神</span><span>·</span>
+      <span>日日精進</span><span>·</span>
+      <span>靜心思考</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80" alt="書本與筆記" />
+          </div>
+          <div class="about-img-sub">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=80" alt="日式靜謐" />
+          </div>
+          <div class="about-badge">
+            <span class="badge-num">04</span>
+            <span class="badge-text">年深耕學習</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-label">我們的故事</p>
+          <h2 class="section-title">從一本筆記本<br />開始的旅程</h2>
+          <p class="about-desc">我們相信，真正的學習不只是吸收知識，更是將所學化為行動的能力。就像日本職人對待每一件作品一樣，我們對待每一次的學習機會，都全心投入、認真對待。</p>
+          <p class="about-desc">這裡是我們記錄成長的地方——不完美，但真實；不快速，但踏實。</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">200+</span>
+              <span class="stat-label">篇學習心得</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">15+</span>
+              <span class="stat-label">個學習主題</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">5k+</span>
+              <span class="stat-label">位讀者共學</span>
+            </div>
+          </div>
+          <a href="#posts" class="btn btn-dark">閱讀心得</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED POSTS -->
+  <section class="posts" id="posts">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">精選文章</p>
+        <h2 class="section-title">近期學習心得</h2>
+        <p class="section-sub">每一篇文章，都是一次真實的學習旅程</p>
+      </div>
+      <div class="posts-grid">
+        <article class="post-card post-card--large" id="post-1">
+          <div class="post-img">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b6571?w=900&q=80" alt="深度閱讀方法" />
+            <span class="post-tag">閱讀技巧</span>
+          </div>
+          <div class="post-body">
+            <p class="post-date">2026 · 05 · 07</p>
+            <h3 class="post-title">深度閱讀的藝術：如何讓每本書都真正「進入」你的大腦</h3>
+            <p class="post-excerpt">閱讀不只是翻頁，而是與作者的對話。這篇心得記錄了我嘗試費曼學習法三個月後的真實改變...</p>
+            <a href="#" class="post-link">繼續閱讀 →</a>
+          </div>
+        </article>
+        <article class="post-card" id="post-2">
+          <div class="post-img">
+            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=600&q=80" alt="時間管理" />
+            <span class="post-tag">時間管理</span>
+          </div>
+          <div class="post-body">
+            <p class="post-date">2026 · 04 · 28</p>
+            <h3 class="post-title">番茄鐘之外：我如何用「時間塊」法完成長期目標</h3>
+            <p class="post-excerpt">不再被碎片時間綁架，用整塊的專注時間做最重要的事...</p>
+            <a href="#" class="post-link">閱讀 →</a>
+          </div>
+        </article>
+        <article class="post-card" id="post-3">
+          <div class="post-img">
+            <img src="https://images.unsplash.com/photo-1517971071642-34a2d3ecc9cd?w=600&q=80" alt="筆記系統" />
+            <span class="post-tag">筆記方法</span>
+          </div>
+          <div class="post-body">
+            <p class="post-date">2026 · 04 · 15</p>
+            <h3 class="post-title">我的第二大腦：用 Zettelkasten 打造知識網絡</h3>
+            <p class="post-excerpt">從零開始建立知識管理系統，六個月後回看，竟然串聯出意想不到的洞見...</p>
+            <a href="#" class="post-link">閱讀 →</a>
+          </div>
+        </article>
+        <article class="post-card" id="post-4">
+          <div class="post-img">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&q=80" alt="語言學習" />
+            <span class="post-tag">語言學習</span>
+          </div>
+          <div class="post-body">
+            <p class="post-date">2026 · 04 · 02</p>
+            <h3 class="post-title">用「可理解輸入」學日語：沉浸式學習實驗報告</h3>
+            <p class="post-excerpt">每天只看日劇、聽 Podcast，完全不背單字，三個月後的成果讓我驚訝...</p>
+            <a href="#" class="post-link">閱讀 →</a>
+          </div>
+        </article>
+        <article class="post-card" id="post-5">
+          <div class="post-img">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&q=80" alt="技能學習" />
+            <span class="post-tag">技能精進</span>
+          </div>
+          <div class="post-body">
+            <p class="post-date">2026 · 03 · 20</p>
+            <h3 class="post-title">刻意練習的真相：為什麼努力有時候沒有用</h3>
+            <p class="post-excerpt">練習一萬小時真的能成為專家嗎？我重新審視了這個理論並找到更有效的方式...</p>
+            <a href="#" class="post-link">閱讀 →</a>
+          </div>
+        </article>
+      </div>
+      <div class="posts-footer">
+        <a href="#" class="btn btn-outline">查看所有文章</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">學習地圖</p>
+        <h2 class="section-title">探索主題分類</h2>
+      </div>
+      <div class="categories-grid">
+        <a href="#" class="cat-card" id="cat-reading">
+          <div class="cat-img"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500&q=80" alt="閱讀" /></div>
+          <div class="cat-info">
+            <h3>閱讀心得</h3>
+            <span>48 篇</span>
+          </div>
+        </a>
+        <a href="#" class="cat-card" id="cat-productivity">
+          <div class="cat-img"><img src="https://images.unsplash.com/photo-1483058712412-4245e9b90334?w=500&q=80" alt="生產力" /></div>
+          <div class="cat-info">
+            <h3>生產力</h3>
+            <span>35 篇</span>
+          </div>
+        </a>
+        <a href="#" class="cat-card" id="cat-language">
+          <div class="cat-img"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500&q=80" alt="語言學習" /></div>
+          <div class="cat-info">
+            <h3>語言學習</h3>
+            <span>27 篇</span>
+          </div>
+        </a>
+        <a href="#" class="cat-card" id="cat-mindset">
+          <div class="cat-img"><img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=500&q=80" alt="心態成長" /></div>
+          <div class="cat-info">
+            <h3>心態成長</h3>
+            <span>41 篇</span>
+          </div>
+        </a>
+        <a href="#" class="cat-card" id="cat-tech">
+          <div class="cat-img"><img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=500&q=80" alt="科技學習" /></div>
+          <div class="cat-info">
+            <h3>科技技能</h3>
+            <span>33 篇</span>
+          </div>
+        </a>
+        <a href="#" class="cat-card" id="cat-life">
+          <div class="cat-img"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=500&q=80" alt="生活學習" /></div>
+          <div class="cat-info">
+            <h3>生活實踐</h3>
+            <span>22 篇</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section class="philosophy" id="philosophy">
+    <div class="philosophy-bg">
+      <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=1600&q=80" alt="日式風景" />
+      <div class="philosophy-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="philosophy-content">
+        <p class="section-label light">我們的信念</p>
+        <h2 class="philosophy-title">學習，是一種生活態度</h2>
+        <div class="philosophy-pillars">
+          <div class="pillar">
+            <span class="pillar-icon">一</span>
+            <h3>用心投入</h3>
+            <p>每次學習都全心投入，不求快，求深。就像職人對待每一道工序。</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">二</span>
+            <h3>認真實踐</h3>
+            <p>知識不只是用來知道，更是用來做到。學完就動手，是我們的原則。</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">三</span>
+            <h3>持續精進</h3>
+            <p>每天進步一點點，比偶爾的爆發更有力量。日積月累，終成大器。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY / TESTIMONIALS -->
+  <section class="community" id="community">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">讀者迴響</p>
+        <h2 class="section-title">共學者的聲音</h2>
+        <p class="section-sub">來自真實讀者的回饋，讓我們繼續前進</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial" id="t1">
+          <div class="t-quote">"</div>
+          <p class="t-text">看了用心學的筆記方法後，我終於建立起屬於自己的知識系統。那種豁然開朗的感覺真的很奇妙。</p>
+          <div class="t-author">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt="讀者" />
+            <div>
+              <strong>林小青</strong>
+              <span>設計師・台北</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial" id="t2">
+          <div class="t-quote">"</div>
+          <p class="t-text">文章寫得很真實，不誇大、不美化，就是認認真真地分享學到的東西。這種態度本身就是一種學習。</p>
+          <div class="t-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="讀者" />
+            <div>
+              <strong>陳威廷</strong>
+              <span>工程師・新竹</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial" id="t3">
+          <div class="t-quote">"</div>
+          <p class="t-text">從閱讀到語言學習，每個主題都有很實用的方法。跟著做了兩個月，確實感受到自己在進步。</p>
+          <div class="t-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="讀者" />
+            <div>
+              <strong>王雅涵</strong>
+              <span>研究生・台南</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter" id="newsletter">
+    <div class="container">
+      <div class="newsletter-box">
+        <div class="newsletter-deco">学</div>
+        <p class="section-label">每週一信</p>
+        <h2 class="newsletter-title">和我們一起，每週精進一點</h2>
+        <p class="newsletter-desc">每週三早上，我們會寄出一封關於學習的信。一個技巧、一個反思、一個推薦。短而有用，不浪費你的時間。</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="輸入你的 Email" class="nl-input" id="nlEmail" required />
+          <button type="submit" class="btn btn-primary">訂閱</button>
+        </form>
+        <p class="nl-note">已有 5,200+ 位讀者訂閱 · 隨時可取消</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-text">
+          <p class="section-label">聯絡我們</p>
+          <h2 class="section-title">有話想說？<br />我們在這裡</h2>
+          <p>無論是學習方法的疑問、合作邀請，或只是想分享你的學習故事，我們都很樂意聆聽。</p>
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="ci-label">Email</span>
+              <span>hello@yongxinxue.tw</span>
+            </div>
+            <div class="contact-item">
+              <span class="ci-label">Instagram</span>
+              <span>@yongxinxue</span>
+            </div>
+            <div class="contact-item">
+              <span class="ci-label">更新頻率</span>
+              <span>每週二、四、六</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="cf-name">你的名字</label>
+            <input type="text" id="cf-name" placeholder="林小明" />
+          </div>
+          <div class="form-group">
+            <label for="cf-email">電子信箱</label>
+            <input type="email" id="cf-email" placeholder="your@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="cf-subject">主題</label>
+            <select id="cf-subject">
+              <option value="">請選擇</option>
+              <option>學習方法討論</option>
+              <option>合作邀請</option>
+              <option>分享我的故事</option>
+              <option>其他</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="cf-msg">內容</label>
+            <textarea id="cf-msg" rows="5" placeholder="寫下你想說的話..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">送出訊息</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">用心學 · 認真做</div>
+          <p>以匠人之心學習，以職人之姿實踐。<br />日日精進，從不停歇。</p>
+          <div class="footer-social">
+            <a href="#" id="social-ig" aria-label="Instagram">IG</a>
+            <a href="#" id="social-yt" aria-label="YouTube">YT</a>
+            <a href="#" id="social-fb" aria-label="Facebook">FB</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>學習主題</h4>
+            <a href="#">閱讀心得</a>
+            <a href="#">時間管理</a>
+            <a href="#">語言學習</a>
+            <a href="#">心態成長</a>
+            <a href="#">技能精進</a>
+          </div>
+          <div class="footer-col">
+            <h4>關於</h4>
+            <a href="#about">我們的故事</a>
+            <a href="#philosophy">學習哲學</a>
+            <a href="#community">讀者社群</a>
+            <a href="#newsletter">週報訂閱</a>
+          </div>
+          <div class="footer-col">
+            <h4>聯絡</h4>
+            <a href="#contact">寫信給我們</a>
+            <a href="#">合作邀請</a>
+            <a href="#">投稿分享</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 用心學 認真做 · 保留所有權利</p>
+        <p>用心做每一件事，就是對世界最好的貢獻。</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-top" id="backTop" aria-label="回到頂部">↑</button>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
